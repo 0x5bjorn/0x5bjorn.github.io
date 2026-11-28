@@ -12,7 +12,7 @@ techStack = "Docker Swarm, Gitlab CI/CD, Nginx, Java, Spring Boot, Golang, Grafa
     [[info.work.description]]
     point = "Tech stack agnostic team isolated global Gitlab CI/CD configurations development"
     [[info.work.description]]
-    point = "Nginx, Consul, Vault, Grafana, Loki, Promtail, Redis, RabbitMQ, RedPanda, Jaeger, Sentry configuration and maintenance"
+    point = "Nginx, Consul, Vault, Grafana, Loki, Promtail, Redis Sentinel, RabbitMQ, RedPanda, Jaeger configuration and maintenance"
     [[info.work.description]]
     point = "Keycloak management and custom plugin development"
     [[info.work.description]]
